@@ -92,6 +92,8 @@ python manage.py runserver
 
 테스트: `python manage.py test api`
 
+[![백엔드 테스트](https://github.com/42JH/IT-doc/actions/workflows/backend-test.yml/badge.svg)](https://github.com/42JH/IT-doc/actions/workflows/backend-test.yml)
+
 <details>
 <summary>(선택) 심평원 실데이터 적재</summary>
 
